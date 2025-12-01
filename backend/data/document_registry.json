@@ -1,0 +1,372 @@
+{
+  "aadhar": {
+    "123412341234": {
+      "status": "verified",
+      "issuing_state": "Delhi",
+      "last_verified": "2024-08-14",
+      "fraud_reports": 0
+    },
+    "567856785678": {
+      "status": "verified",
+      "issuing_state": "Gujarat",
+      "last_verified": "2023-12-02",
+      "fraud_reports": 1
+    },
+    "890189018901": {
+      "status": "watchlist",
+      "issuing_state": "Maharashtra",
+      "last_verified": "2022-11-19",
+      "fraud_reports": 3
+    },
+    "432143214321": {
+      "status": "verified",
+      "issuing_state": "Gujarat",
+      "last_verified": "2024-01-10",
+      "fraud_reports": 0
+    },
+    "219921992199": {
+      "status": "verified",
+      "issuing_state": "Gujarat",
+      "last_verified": "2024-03-08",
+      "fraud_reports": 0
+    },
+    "301230123012": {
+      "status": "verified",
+      "issuing_state": "Kerala",
+      "last_verified": "2024-04-30",
+      "fraud_reports": 0
+    },
+    "765476547654": {
+      "status": "watchlist",
+      "issuing_state": "Punjab",
+      "last_verified": "2022-09-17",
+      "fraud_reports": 2
+    },
+    "918291829182": {
+      "status": "verified",
+      "issuing_state": "Rajasthan",
+      "last_verified": "2023-06-28",
+      "fraud_reports": 0
+    },
+    "147214721472": {
+      "status": "verified",
+      "issuing_state": "Karnataka",
+      "last_verified": "2024-02-19",
+      "fraud_reports": 0
+    },
+    "654365436543": {
+      "status": "verified",
+      "issuing_state": "West Bengal",
+      "last_verified": "2024-05-02",
+      "fraud_reports": 0
+    },
+    "852085208520": {
+      "status": "watchlist",
+      "issuing_state": "Uttar Pradesh",
+      "last_verified": "2021-12-11",
+      "fraud_reports": 2
+    },
+    "210021002100": {
+      "status": "verified",
+      "issuing_state": "Delhi",
+      "last_verified": "2024-07-01",
+      "fraud_reports": 0
+    },
+    "369936993699": {
+      "status": "verified",
+      "issuing_state": "Kerala",
+      "last_verified": "2024-05-15",
+      "fraud_reports": 0
+    },
+    "908790879087": {
+      "status": "verified",
+      "issuing_state": "Himachal Pradesh",
+      "last_verified": "2023-09-21",
+      "fraud_reports": 0
+    },
+    "567056705670": {
+      "status": "verified",
+      "issuing_state": "Uttar Pradesh",
+      "last_verified": "2024-03-21",
+      "fraud_reports": 0
+    },
+    "714371437143": {
+      "status": "verified",
+      "issuing_state": "Tamil Nadu",
+      "last_verified": "2024-02-28",
+      "fraud_reports": 0
+    },
+    "480248024802": {
+      "status": "watchlist",
+      "issuing_state": "Goa",
+      "last_verified": "2022-05-19",
+      "fraud_reports": 1
+    },
+    "240124012401": {
+      "status": "verified",
+      "issuing_state": "Telangana",
+      "last_verified": "2024-01-30",
+      "fraud_reports": 0
+    },
+    "135713571357": {
+      "status": "verified",
+      "issuing_state": "Gujarat",
+      "last_verified": "2024-07-29",
+      "fraud_reports": 0
+    },
+    "975397539753": {
+      "status": "verified",
+      "issuing_state": "Delhi",
+      "last_verified": "2024-06-18",
+      "fraud_reports": 0
+    }
+  },
+  "passport": {
+    "P1234567": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2031-05-18"
+    },
+    "Q7654321": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2030-11-04"
+    },
+    "M9081726": {
+      "status": "flagged",
+      "country": "India",
+      "expiry": "2027-09-15"
+    },
+    "L5647382": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2029-02-28"
+    },
+    "R3456123": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2031-12-30"
+    },
+    "K1122334": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2032-08-19"
+    },
+    "H8765432": {
+      "status": "flagged",
+      "country": "India",
+      "expiry": "2026-07-07"
+    },
+    "G2345612": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2028-03-14"
+    },
+    "F9038451": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2029-11-22"
+    },
+    "B7788996": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2030-01-09"
+    },
+    "C4455667": {
+      "status": "flagged",
+      "country": "India",
+      "expiry": "2025-06-30"
+    },
+    "D2233445": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2029-09-27"
+    },
+    "E3344556": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2032-04-01"
+    },
+    "J6655443": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2031-07-13"
+    },
+    "Z1092837": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2033-08-23"
+    },
+    "Y5647382": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2030-10-11"
+    },
+    "X3322114": {
+      "status": "flagged",
+      "country": "India",
+      "expiry": "2026-01-20"
+    },
+    "W1122446": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2031-03-05"
+    },
+    "V6677889": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2030-08-15"
+    },
+    "U5566778": {
+      "status": "valid",
+      "country": "India",
+      "expiry": "2032-02-09"
+    }
+  },
+  "education_certificate": {
+    "EDU-DEL-2020-001": {
+      "status": "valid",
+      "institution": "University of Delhi",
+      "graduation_year": 2020
+    },
+    "EDU-GUJ-2019-014": {
+      "status": "valid",
+      "institution": "Gujarat Technological University",
+      "graduation_year": 2019
+    },
+    "EDU-MUM-2018-221": {
+      "status": "valid",
+      "institution": "IIT Bombay",
+      "graduation_year": 2018
+    },
+    "EDU-AHD-2021-078": {
+      "status": "valid",
+      "institution": "IIM Ahmedabad",
+      "graduation_year": 2021
+    },
+    "EDU-NID-2017-033": {
+      "status": "valid",
+      "institution": "National Institute of Design",
+      "graduation_year": 2017
+    },
+    "EDU-KER-2022-120": {
+      "status": "valid",
+      "institution": "Government Engineering College Thrissur",
+      "graduation_year": 2022
+    },
+    "EDU-PUN-2020-056": {
+      "status": "valid",
+      "institution": "Punjab University",
+      "graduation_year": 2020
+    },
+    "EDU-RAJ-2016-011": {
+      "status": "valid",
+      "institution": "University of Rajasthan",
+      "graduation_year": 2016
+    },
+    "EDU-KAR-2019-089": {
+      "status": "valid",
+      "institution": "VTU",
+      "graduation_year": 2019
+    },
+    "EDU-KOL-2015-200": {
+      "status": "valid",
+      "institution": "Calcutta Medical College",
+      "graduation_year": 2015
+    },
+    "EDU-UP-2014-064": {
+      "status": "valid",
+      "institution": "Banaras Hindu University",
+      "graduation_year": 2014
+    },
+    "EDU-DEL-2013-045": {
+      "status": "valid",
+      "institution": "Jamia Millia Islamia",
+      "graduation_year": 2013
+    },
+    "EDU-KOC-2020-099": {
+      "status": "valid",
+      "institution": "CUSAT",
+      "graduation_year": 2020
+    },
+    "EDU-HP-2021-032": {
+      "status": "valid",
+      "institution": "HP University",
+      "graduation_year": 2021
+    },
+    "EDU-UP-2022-043": {
+      "status": "valid",
+      "institution": "Aligarh Muslim University",
+      "graduation_year": 2022
+    },
+    "EDU-TN-2017-210": {
+      "status": "valid",
+      "institution": "Madras Christian College",
+      "graduation_year": 2017
+    },
+    "EDU-GOA-2018-088": {
+      "status": "flagged",
+      "institution": "Goa University",
+      "graduation_year": 2018
+    },
+    "EDU-TEL-2019-025": {
+      "status": "valid",
+      "institution": "Osmania University",
+      "graduation_year": 2019
+    },
+    "EDU-GUJ-2020-091": {
+      "status": "valid",
+      "institution": "MS University Baroda",
+      "graduation_year": 2020
+    },
+    "EDU-NCR-2022-117": {
+      "status": "valid",
+      "institution": "IP University",
+      "graduation_year": 2022
+    }
+  },
+  "income_certificate": {
+    "INC-KER-2024-120": {
+      "status": "valid",
+      "issuing_authority": "Kerala Revenue Department",
+      "district": "Thrissur",
+      "assessed_income": 380000,
+      "issued_on": "2024-02-10"
+    },
+    "INC-PUN-2019-050": {
+      "status": "flagged",
+      "issuing_authority": "Punjab District Magistrate",
+      "district": "Ludhiana",
+      "assessed_income": 920000,
+      "issued_on": "2023-11-18"
+    },
+    "INC-DEL-2023-090": {
+      "status": "valid",
+      "issuing_authority": "Delhi SDM Office",
+      "district": "South Delhi",
+      "assessed_income": 610000,
+      "issued_on": "2023-08-05"
+    },
+    "INC-MAH-2022-044": {
+      "status": "watchlist",
+      "issuing_authority": "Maharashtra Revenue Dept",
+      "district": "Mumbai City",
+      "assessed_income": 845000,
+      "issued_on": "2022-12-30"
+    }
+  },
+  "blacklisted_numbers": {
+    "aadhar": [
+      "999999999999",
+      "101010101010"
+    ],
+    "passport": [
+      "A0000000",
+      "B0000000"
+    ],
+    "education_certificate": [
+      "EDU-FAKE-000"
+    ]
+  }
+}
+
